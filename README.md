@@ -203,21 +203,6 @@ Recommendation: Monitor 50-day MA for reversal
 4. ✅ **Moving average crossovers** reliably signal trend changes
 5. ✅ **Current bullish trend** but showing short-term consolidation
 
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-
 ## 🙏 Acknowledgments
 
 - ITC Limited for historical stock data
@@ -234,5 +219,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## ⚠️ Disclaimer
 
 This analysis is for **educational purposes only**. It does not constitute financial advice. Always consult with a qualified financial advisor before making investment decisions. Past performance does not guarantee future results.
+
 
 
