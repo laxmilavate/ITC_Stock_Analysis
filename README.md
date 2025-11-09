@@ -75,8 +75,6 @@ ITC-Stock-Analysis/
 - **PySpark SQL** - SQL-based data analysis
 - **Python 3.8+** - Core programming language
 - **Jupyter Notebook** - Interactive development
-- **Pandas** - Data manipulation (for visualization prep)
-- **Matplotlib & Seaborn** - Data visualization
 - **Java 8** - PySpark runtime environment
 
 ## 📋 Prerequisites
@@ -236,4 +234,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## ⚠️ Disclaimer
 
 This analysis is for **educational purposes only**. It does not constitute financial advice. Always consult with a qualified financial advisor before making investment decisions. Past performance does not guarantee future results.
+
 
